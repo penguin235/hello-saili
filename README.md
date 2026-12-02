@@ -10,8 +10,8 @@ A lightweight, static personal website designed for GitHub Pages. It uses plain 
 
 ## Publish with GitHub Pages
 
-1. Create a **public** GitHub repository named `YOUR-USERNAME.github.io`. The name must match your GitHub username exactly.
-2. Push this folder's files to the repository's `main` branch.
-3. In the repository, open **Settings > Pages** and set the source to **GitHub Actions**.
-4. The included workflow deploys the site on every push to `main`. Check the **Actions** tab for deployment status.
-5. Once the deployment finishes, visit `https://YOUR-USERNAME.github.io`.
+This site is published from the `penguin235/hello-saili` repository at <https://penguin235.github.io/hello-saili/>.
+
+To publish it from another repository, push these files to its `main` branch, then open **Settings > Pages** and set the source to **GitHub Actions**. The included workflow deploys the site on every push to `main`.
+
+For a root personal site at `https://YOUR-USERNAME.github.io/`, the repository itself must be named `YOUR-USERNAME.github.io`.
